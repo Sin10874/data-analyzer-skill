@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# User data (DO NOT commit sensitive user files)
+uploads/*.xlsx
+uploads/*.xls
+uploads/*.csv
+uploads/*.pdf
+uploads/*.docx
+uploads/*.txt
+
+# Generated outputs
+outputs/charts/*.png
+outputs/charts/*.jpg
+outputs/charts/*.svg
+outputs/reports/*.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
